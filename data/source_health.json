@@ -32,13 +32,13 @@
         "items": 240
       },
       "https://www.ons.gov.uk/releasecalendar/data.ics?release-type=type-upcoming": {
-        "attempts": 542,
-        "successes": 538,
+        "attempts": 543,
+        "successes": 539,
         "failures": 4,
-        "items": 4135
+        "items": 4150
       }
     },
-    "last_success": "2026-12-14T23:08:13.911085",
+    "last_success": "2026-12-16T01:28:00.124730",
     "last_failure": "2026-04-19T18:02:21.031867"
   },
   "Statistics Norway Upcoming Releases": {
@@ -68,10 +68,10 @@
   "US Census Releases": {
     "pages": {
       "https://www.census.gov/data/what-is-data-census-gov/upcoming-releases.html": {
-        "attempts": 560,
-        "successes": 527,
+        "attempts": 561,
+        "successes": 528,
         "failures": 33,
-        "items": 6946
+        "items": 6969
       },
       "https://www.census.gov/newsroom.html": {
         "attempts": 5,
@@ -92,7 +92,7 @@
         "items": 48
       }
     },
-    "last_success": "2026-12-14T23:08:18.045294",
+    "last_success": "2026-12-16T01:28:01.652280",
     "last_failure": "2026-07-13T08:32:53.305604"
   },
   "Finngen Signals": {
@@ -134,13 +134,13 @@
         "items": 0
       },
       "https://ec.europa.eu/eurostat/web/main/news/release-calendar": {
-        "attempts": 550,
-        "successes": 526,
+        "attempts": 551,
+        "successes": 527,
         "failures": 24,
-        "items": 2282
+        "items": 2288
       }
     },
-    "last_success": "2026-12-14T23:08:22.673098",
+    "last_success": "2026-12-16T01:28:02.364165",
     "last_failure": "2026-11-22T13:31:46.344817"
   },
   "Statistics Sweden Publishing Calendar": {
@@ -242,14 +242,14 @@
   "DHS Program News": {
     "pages": {
       "https://dhsprogram.com/rss/news.cfm": {
-        "attempts": 558,
+        "attempts": 559,
         "successes": 50,
-        "failures": 508,
+        "failures": 509,
         "items": 50
       }
     },
     "last_success": "2026-12-04T14:04:14.851274",
-    "last_failure": "2026-12-14T23:08:17.624891"
+    "last_failure": "2026-12-16T01:28:01.362738"
   },
   "Eurostat Dataset Update RSS": {
     "pages": {
@@ -284,13 +284,13 @@
         "items": 0
       },
       "https://www.un.org/development/desa/pd/news": {
-        "attempts": 547,
-        "successes": 494,
+        "attempts": 548,
+        "successes": 495,
         "failures": 53,
-        "items": 1175
+        "items": 1177
       }
     },
-    "last_success": "2026-12-14T23:08:19.728132",
+    "last_success": "2026-12-16T01:28:12.320174",
     "last_failure": "2026-09-08T09:57:15.227869"
   },
   "All of Us Research Program": {
@@ -398,25 +398,25 @@
         "items": 4
       },
       "https://www.ukbiobank.ac.uk/feed/": {
-        "attempts": 548,
-        "successes": 545,
+        "attempts": 549,
+        "successes": 546,
         "failures": 3,
-        "items": 4583
+        "items": 4603
       }
     },
-    "last_success": "2026-12-14T23:08:21.867492",
+    "last_success": "2026-12-16T01:27:58.508560",
     "last_failure": "2026-10-12T13:24:44.969400"
   },
   "Our Future Health UK": {
     "pages": {
       "https://ourfuturehealth.org.uk/news/": {
-        "attempts": 559,
-        "successes": 559,
+        "attempts": 560,
+        "successes": 560,
         "failures": 0,
-        "items": 2877
+        "items": 2882
       }
     },
-    "last_success": "2026-12-14T23:08:09.348236",
+    "last_success": "2026-12-16T01:27:49.630040",
     "last_failure": ""
   },
   "GDELT Demography & Cohorts": {
@@ -434,22 +434,22 @@
   "Statistics Sweden": {
     "pages": {
       "https://www.scb.se/en/finding-statistics/publishing-calendar/": {
-        "attempts": 569,
-        "successes": 565,
+        "attempts": 570,
+        "successes": 566,
         "failures": 4,
-        "items": 4382
+        "items": 4403
       }
     },
-    "last_success": "2026-12-14T23:08:04.435501",
+    "last_success": "2026-12-16T01:27:45.174193",
     "last_failure": "2026-03-10T08:54:10.067456"
   },
   "CBS Netherlands": {
     "pages": {
       "https://www.cbs.nl/en-gb/publication-calendar": {
-        "attempts": 555,
-        "successes": 541,
+        "attempts": 556,
+        "successes": 542,
         "failures": 14,
-        "items": 1259
+        "items": 1262
       },
       "https://www.cbs.nl/en-gb/rss": {
         "attempts": 5,
@@ -458,7 +458,7 @@
         "items": 12
       }
     },
-    "last_success": "2026-12-14T23:08:18.417930",
+    "last_success": "2026-12-16T01:28:02.839835",
     "last_failure": "2026-11-26T15:36:16.910356"
   },
   "Eurostat Dataset Updates": {
@@ -494,13 +494,13 @@
         "items": 0
       },
       "https://www.nrscotland.gov.uk/statistics-and-data/upcoming-publications/": {
-        "attempts": 542,
-        "successes": 536,
+        "attempts": 543,
+        "successes": 537,
         "failures": 6,
-        "items": 2506
+        "items": 2514
       }
     },
-    "last_success": "2026-12-14T23:08:21.198590",
+    "last_success": "2026-12-16T01:28:03.662860",
     "last_failure": "2026-11-22T13:31:44.118147"
   },
   "Statistics Japan (e-Stat)": {
@@ -512,37 +512,37 @@
         "items": 0
       },
       "https://www.stat.go.jp/english/info/news/": {
-        "attempts": 567,
-        "successes": 461,
+        "attempts": 568,
+        "successes": 462,
         "failures": 106,
-        "items": 1548
+        "items": 1553
       }
     },
-    "last_success": "2026-12-14T23:08:01.665032",
+    "last_success": "2026-12-16T01:27:43.514304",
     "last_failure": "2026-06-11T19:58:37.643393"
   },
   "KOSTAT South Korea": {
     "pages": {
       "https://kostat.go.kr/anse/": {
-        "attempts": 567,
-        "successes": 384,
+        "attempts": 568,
+        "successes": 385,
         "failures": 183,
-        "items": 1836
+        "items": 1841
       }
     },
-    "last_success": "2026-12-14T23:08:05.584810",
+    "last_success": "2026-12-16T01:27:45.395516",
     "last_failure": "2026-12-13T20:13:38.013654"
   },
   "NBS China": {
     "pages": {
       "http://www.stats.gov.cn/english/PressRelease/": {
-        "attempts": 563,
-        "successes": 259,
+        "attempts": 564,
+        "successes": 260,
         "failures": 304,
-        "items": 309
+        "items": 311
       }
     },
-    "last_success": "2026-12-14T23:08:18.852409",
+    "last_success": "2026-12-16T01:27:59.142364",
     "last_failure": "2026-12-13T20:12:58.661004"
   }
 }
