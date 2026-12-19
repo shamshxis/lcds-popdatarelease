@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:57:51.892093",
+  "generated_at": "2026-12-19T20:27:24.327797",
   "logs": [
     {
       "source": "Statistics Japan (e-Stat)",
@@ -15,7 +15,7 @@
     },
     {
       "source": "ONS Upcoming Releases",
-      "items": 9
+      "items": 8
     },
     {
       "source": "DHS Program News",
@@ -26,28 +26,28 @@
       "items": 2
     },
     {
-      "source": "US Census Releases",
-      "items": 20
+      "source": "UN Population Division",
+      "items": 1
     },
     {
       "source": "UK Biobank News",
-      "items": 17
-    },
-    {
-      "source": "UN Population Division",
-      "items": 0
-    },
-    {
-      "source": "NRS Scotland",
-      "items": 7
+      "items": 20
     },
     {
       "source": "CBS Netherlands",
       "items": 5
     },
     {
+      "source": "US Census Releases",
+      "items": 20
+    },
+    {
       "source": "Eurostat Release Calendar",
       "items": 11
+    },
+    {
+      "source": "NRS Scotland",
+      "items": 7
     },
     {
       "source": "KOSTAT South Korea",
@@ -55,13 +55,13 @@
     }
   ],
   "metrics": {
-    "records": 442,
+    "records": 443,
     "upcoming": 1,
     "red_flags": 0,
     "deletions": 0,
     "academic_matches": 1,
     "next_14_days": 1,
-    "fallback_hits": 588,
-    "generated_at": "2026-12-19T10:57:51.892778"
+    "fallback_hits": 590,
+    "generated_at": "2026-12-19T20:27:24.328461"
   }
 }
