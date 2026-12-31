@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:53:30.999104",
+  "generated_at": "2026-12-31T13:23:21.136491",
   "logs": [
     {
       "source": "Statistics Japan (e-Stat)",
       "items": 5
-    },
-    {
-      "source": "Statistics Sweden",
-      "items": 1
     },
     {
       "source": "KOSTAT South Korea",
@@ -18,20 +14,8 @@
       "items": 5
     },
     {
-      "source": "US Census Releases",
-      "items": 12
-    },
-    {
       "source": "ONS Upcoming Releases",
-      "items": 7
-    },
-    {
-      "source": "DHS Program News",
-      "items": 0
-    },
-    {
-      "source": "UK Biobank News",
-      "items": 20
+      "items": 6
     },
     {
       "source": "NBS China",
@@ -39,29 +23,45 @@
     },
     {
       "source": "Eurostat Release Calendar",
-      "items": 8
+      "items": 7
+    },
+    {
+      "source": "UN Population Division",
+      "items": 1
     },
     {
       "source": "NRS Scotland",
       "items": 5
     },
     {
-      "source": "UN Population Division",
-      "items": 2
+      "source": "US Census Releases",
+      "items": 18
+    },
+    {
+      "source": "UK Biobank News",
+      "items": 20
+    },
+    {
+      "source": "DHS Program News",
+      "items": 0
     },
     {
       "source": "CBS Netherlands",
       "items": 3
+    },
+    {
+      "source": "Statistics Sweden",
+      "items": 5
     }
   ],
   "metrics": {
-    "records": 443,
-    "upcoming": 1,
+    "records": 438,
+    "upcoming": 3,
     "red_flags": 1,
     "deletions": 1,
     "academic_matches": 1,
     "next_14_days": 1,
-    "fallback_hits": 592,
-    "generated_at": "2026-12-30T22:53:30.999773"
+    "fallback_hits": 584,
+    "generated_at": "2026-12-31T13:23:21.137533"
   }
 }
